@@ -4,7 +4,7 @@
   // Le calcul est refait à chaque chargement de la page.
   let target = $state("2026-12-08T12:00");
   //let target = $state("2026-12-12T12:00");
-  let label = $state("Fin Des votes");
+  let label = $state("Fin de la Premiere vague de votes");
   let now = $state(Date.now());
 
   // Tick chaque seconde

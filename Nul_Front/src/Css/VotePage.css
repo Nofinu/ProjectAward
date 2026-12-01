@@ -1,3 +1,9 @@
+ h1{
+    font-size: 4rem;
+    text-align: center;
+    margin: 18px;
+ }
+ 
  .grid {
      display: grid;
      grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -163,10 +169,6 @@
 
  /* Mobile : 1 par ligne */
  @media (max-width: 800px) {
-     h1 {
-         font-size: 1.5rem;
-         padding: 0 8px;
-     }
 
      .grid {
          grid-template-columns: 1fr;

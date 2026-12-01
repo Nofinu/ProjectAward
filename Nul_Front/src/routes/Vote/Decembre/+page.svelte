@@ -48,6 +48,7 @@
     </div>
 {/if}
 
+<h1>Décembre</h1>
 <div class="grid">
     {#each Games as game}
         <div class="game">
